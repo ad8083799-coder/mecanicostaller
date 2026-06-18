@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo de Herramientas - Frenos Toto</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" href="../imagen/logo.jpg">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<!-- CABECERA -->
+<header class="cabecera">
+
+    <div class="logo">
+        <img src="../imagen/logo.jpg" alt="Logo de Frenos Toto" width="200">
+    </div>
+
+    <nav class="menu">
+
+        <div class="hamburguesa" id="hamburguesa">
+            <span class="barra"></span>
+            <span class="barra"></span>
+            <span class="barra"></span>
+        </div>
+
+        <ul class="menulista" id="menulista">
+
+            <li class="menuitem">
+                <a href="../index.html" class="menulink">INICIO</a>
+            </li>
+
+            <li class="menuitem">
+                <a href="catalogo de herramientas.html" class="menulink">
+                    CATÁLOGO DE HERRAMIENTAS
+                </a>
+            </li>
+
+            <li class="menuitem">
+                <a href="sucursales.html" class="menulink">SUCURSALES</a>
+            </li>
+
+            <li class="menuitem">
+                <a href="EVENTOS PRIVADOS.html" class="menulink">VENTAJAS VIP</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<section class="banner">
+<video autoplay muted loop src="../video/TOTO.mp4"></video>
+    <div class="banner-contenido">
+
+        <h1>Catálogo de Herramientas</h1>
+
+        <h2>Herramientas profesionales para tu taller</h2>
+
+        <p>
+            En Frenos Toto ofrecemos herramientas de alta calidad para el mantenimiento
+            y reparación automotriz, garantizando seguridad y eficiencia en cada trabajo.
+        </p>
+
+        <h3>¿Qué encontrarás en nuestro catálogo?</h3>
+
+        <ul>
+            <li>Herramientas manuales profesionales.</li>
+            <li>Equipos hidráulicos.</li>
+            <li>Herramientas neumáticas.</li>
+            <li>Accesorios para taller mecánico.</li>
+        </ul>
+
+    </div>
+
+    <div class="banner-img">
+        
+    </div>
+
+</section>
+
+
+<section class="sobre-nosotros">
+
+    <div class="nosotros-img">
+        <img src="../imagen/este.jpg" alt="Taller Frenos Toto" width="500">
+    </div>
+
+    <div class="nosotros-texto">
+
+        <h2>Calidad en herramientas</h2>
+
+        <h3>Compromiso</h3>
+
+        <p>
+            Ofrecer herramientas resistentes, duraderas y confiables para trabajos mecánicos profesionales.
+        </p>
+
+        <h3>Ventajas</h3>
+
+        <ul>
+            <li>Alta durabilidad.</li>
+            <li>Precios accesibles.</li>
+            <li>Marcas confiables.</li>
+            <li>Garantía en productos seleccionados.</li>
+        </ul>
+
+        <p>
+            Todo lo que necesitas para tu taller en un solo lugar.
+        </p>
+
+        <button class="btn-sec">
+            VER CATÁLOGO COMPLETO
+        </button>
+
+    </div>
+
+</section>
+
+
+<h2 class="titulo-seccion">Herramientas disponibles</h2>
+
+<section class="productos">
+
+    <article class="tarjeta">
+        <img src="../imagen/gato.jpg" alt="Gato hidráulico">
+        <h3>Gato Hidráulico</h3>
+        <p>Ideal para levantar vehículos de forma segura.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/llave.png" alt="Llave de torque">
+        <h3>Llave de Torque</h3>
+        <p>Permite ajustar tornillos con precisión profesional.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/compresor.webp" alt="Compresor de aire">
+        <h3>Compresor de Aire</h3>
+        <p>Herramienta esencial para talleres mecánicos.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/juego.webp" alt="Juego de herramientas">
+        <h3>Juego de Herramientas</h3>
+        <p>Kit completo para reparación automotriz.</p>
+    </article>
+
+</section>
+
+
+<footer class="pie">
+
+    <p>Frenos Toto © 2025</p>
+    <p>Contáctanos: +52 951 456 7686</p>
+
+</footer>
+
+</div>
+
+
+<script>
+
+const hamburguesa = document.getElementById("hamburguesa");
+const menulista = document.getElementById("menulista");
+
+hamburguesa.addEventListener("click", () => {
+    hamburguesa.classList.toggle("active");
+    menulista.classList.toggle("active");
+});
+
+</script>
+
+</body>
+</html>

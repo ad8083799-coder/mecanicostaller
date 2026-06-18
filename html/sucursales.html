@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sucursales - Frenos Toto</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" href="../imagen/logo.jpg">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+
+<header class="cabecera">
+
+    <div class="logo">
+        <img src="../imagen/logo.jpg" alt="Logo de Frenos Toto" width="200">
+    </div>
+
+    <nav class="menu">
+
+        <div class="hamburguesa" id="hamburguesa">
+            <span class="barra"></span>
+            <span class="barra"></span>
+            <span class="barra"></span>
+        </div>
+
+        <ul class="menulista" id="menulista">
+
+            <li class="menuitem">
+                <a href="../index.html" class="menulink">INICIO</a>
+            </li>
+
+            <li class="menuitem">
+                <a href="catalogo de herramientas.html" class="menulink">CATÁLOGO</a>
+            </li>
+
+            <li class="menuitem">
+                <a href="sucursales.html" class="menulink">SUCURSALES</a>
+            </li>
+
+            <li class="menuitem">
+                <a href="EVENTOS PRIVADOS.html" class="menulink">VENTAJAS VIP</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<section class="banner">
+<video autoplay muted loop src="../video/TOTO.mp4"></video>
+    <div class="banner-contenido">
+
+        <h1>Nuestras Sucursales</h1>
+
+        <h2>Encuentra la más cercana a ti</h2>
+
+        <p>
+            En Frenos Toto contamos con diferentes sucursales para brindarte
+            un servicio rápido, confiable y cercano a tu ubicación.
+        </p>
+
+        <h3>Atención en todo momento</h3>
+
+        <p>
+            Nuestro personal está capacitado para ofrecerte la mejor atención
+            en cada una de nuestras sucursales.
+        </p>
+
+        <ul>
+            <li>Servicio profesional.</li>
+            <li>Atención personalizada.</li>
+            <li>Diagnóstico rápido.</li>
+            <li>Repuestos de calidad.</li>
+        </ul>
+
+    </div>
+
+    <div class="banner-img">
+     
+    </div>
+
+</section>
+
+
+<section class="sobre-nosotros">
+
+    <div class="nosotros-img">
+        <img src="../imagen/ubicacion.webp" alt="Taller Frenos Toto" width="500">
+    </div>
+
+    <div class="nosotros-texto">
+
+        <h2>Ubicaciones</h2>
+
+        <h3>Sucursal Centro</h3>
+        <p>Av. Principal #123, Centro, Tu Ciudad</p>
+
+        <h3>Sucursal Norte</h3>
+        <p>Blvd. Norte #456, Zona Norte</p>
+
+        <h3>Sucursal Sur</h3>
+        <p>Calle Sur #789, Colonia Industrial</p>
+
+        <h3>Horario</h3>
+        <p>Lunes a Sábado: 8:00 AM - 6:00 PM</p>
+
+        <button class="btn-sec">
+            VER MAPA
+        </button>
+
+    </div>
+
+</section>
+
+<h2 class="titulo-seccion">Visítanos en cualquiera de nuestras sucursales</h2>
+
+<section class="productos">
+
+    <article class="tarjeta">
+        <img src="../imagen/centro.jpg" alt="Sucursal Centro">
+        <h3>Centro</h3>
+        <p>La sucursal principal con servicio completo.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/norte.jpg" alt="Sucursal Norte">
+        <h3>Norte</h3>
+        <p>Atención rápida y servicio especializado.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/sur.jpg" alt="Sucursal Sur">
+        <h3>Sur</h3>
+        <p>Ideal para mantenimiento y revisiones.</p>
+    </article>
+
+    <article class="tarjeta">
+        <img src="../imagen/vip.webp" alt="Atención clientes">
+        <h3>Atención VIP</h3>
+        <p>Servicio exclusivo para clientes frecuentes.</p>
+    </article>
+
+</section>
+
+
+<footer class="pie">
+
+    <p>Frenos Toto © 2025</p>
+    <p>Contáctanos: +52 951 456 7686</p>
+
+</footer>
+
+</div>
+
+
+<script>
+const hamburguesa = document.getElementById("hamburguesa");
+const menulista = document.getElementById("menulista");
+
+hamburguesa.addEventListener("click", () => {
+    hamburguesa.classList.toggle("active");
+    menulista.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
